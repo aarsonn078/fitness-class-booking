@@ -1,13 +1,22 @@
+# dependencies
 node_modules/
+
+# build output
 dist/
 coverage/
+
+# env / secrets
 .env
 .env.*
 !.env.example
+
+# logs and OS files
 *.log
 npm-debug.log*
 .DS_Store
 Thumbs.db
+
+# editor
 .vscode/*
 !.vscode/extensions.json
 .idea/
