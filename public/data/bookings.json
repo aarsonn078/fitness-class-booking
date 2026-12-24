@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "classId": 1,
+    "memberName": "Demo Member",
+    "email": "demo@fitpulse.test",
+    "attendees": 1,
+    "sessionDate": "2027-01-11",
+    "notes": "First yoga class - please recommend a mat position.",
+    "createdAt": "2026-12-01T09:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "classId": 3,
+    "memberName": "Demo Member",
+    "email": "demo@fitpulse.test",
+    "attendees": 1,
+    "sessionDate": "2027-01-13",
+    "notes": "",
+    "createdAt": "2026-12-02T18:05:00.000Z"
+  },
+  {
+    "id": 3,
+    "classId": 6,
+    "memberName": "Demo Member",
+    "email": "demo@fitpulse.test",
+    "attendees": 2,
+    "sessionDate": "2027-01-16",
+    "notes": "Bringing a friend who has boxed before.",
+    "createdAt": "2026-12-05T12:45:00.000Z"
+  },
+  {
+    "id": 4,
+    "classId": 4,
+    "memberName": "Demo Member",
+    "email": "demo@fitpulse.test",
+    "attendees": 1,
+    "sessionDate": "2027-01-21",
+    "notes": "",
+    "createdAt": "2026-12-08T07:10:00.000Z"
+  },
+  {
+    "id": 5,
+    "classId": 12,
+    "memberName": "Demo Member",
+    "email": "demo@fitpulse.test",
+    "attendees": 1,
+    "sessionDate": "2027-01-28",
+    "notes": "Prefer a reformer near the window.",
+    "createdAt": "2026-12-10T16:20:00.000Z"
+  }
+]
