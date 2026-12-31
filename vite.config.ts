@@ -1,14 +1,13 @@
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 
-// GitHub Pages serves the site from https://<user>.github.io/<repository-name>/
-// IMPORTANT: change the value below if your repository has a different name.
 const REPOSITORY_NAME = "fitness-class-booking";
 
 export default defineConfig(({ command }) => ({
   plugins: [react()],
-  // In dev the app is served from "/", in production from "/<repository-name>/".
-  base: command === "build" ? `/${REPOSITORY_NAME}/` : "/",
+  // Vercel sets process.env.VERCEL automatically; serve from "/" there and in dev.
+  base:
+    command === "build" && !process.env.VERCEL ? `/${REPOSITORY_NAME}/` : "/",
   test: {
     globals: true,
     environment: "jsdom",
